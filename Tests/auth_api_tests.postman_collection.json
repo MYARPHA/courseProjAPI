@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "Auth API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "User Registration",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:6002/api/user/auth/register",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "6002",
+          "path": ["api", "user", "auth", "register"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"email\": \"test@example.com\",\n\t\"password\": \"Test123!\",\n\t\"fullName\": \"Test User\",\n\t\"role\": \"accountant\"\n}"
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "User Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:6002/api/user/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "6002",
+          "path": ["api", "user", "auth", "login"]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"email\": \"test@example.com\",\n\t\"password\": \"Test123!\"\n}"
+        }
+      },
+      "response": []
+    }
+  ]
+}
